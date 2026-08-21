@@ -1,0 +1,8 @@
+@import url(https://fonts.google.com/specimen/Bangers?preview.script=Latn);
+@import "tailwindcss";
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
